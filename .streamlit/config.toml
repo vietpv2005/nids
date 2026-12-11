@@ -1,0 +1,2 @@
+[server]
+maxUploadSize = 1000      # MB, mặc định của Streamlit chỉ 200

@@ -1,0 +1,7 @@
+feature_set: full
+
+# Từ chối tấn công "lạ": nếu điểm tầng 2 cao nhất < threshold thì gán Unknown Attack.
+# Để tắt cho đến khi bạn tune threshold trên val.
+reject:
+  enabled: false
+  threshold: null

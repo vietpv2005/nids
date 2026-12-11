@@ -1,0 +1,26 @@
+{
+  "split_ids": {
+    "sample_id_unique": true,
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "exact": {
+    "rows": 2521028,
+    "rows_dup_in_model_feature_space": 23768,
+    "val_rows_identical_to_train": 5718,
+    "test_rows_identical_to_train": 5725,
+    "feature_vectors_with_conflicting_labels": 718,
+    "rows_in_conflicting_vectors": 1444
+  },
+  "near_dup": {
+    "d1": {
+      "val": 0.5507233154702641,
+      "test": 0.5498347897486345
+    },
+    "d2": {
+      "val": 0.28544285470621134,
+      "test": 0.28528022276609166
+    }
+  }
+}

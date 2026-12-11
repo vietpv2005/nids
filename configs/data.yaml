@@ -1,0 +1,100 @@
+paths:
+  raw_dir: data/raw
+  raw_merged: data/interim/raw_merged.parquet
+  merged: data/interim/merged.parquet
+  qa_dir: data/interim/qa
+label_column: Label
+meta_keep:                 # giữ lại nhưng không dùng làm đặc trưng
+  - Timestamp
+  - source_file
+drop_columns:              # bỏ hẳn
+  - Flow ID
+  - Source IP
+  - Destination IP
+  - Source Port
+  - Fwd Header Length.1    # cột trùng với Fwd Header Length
+seed: 42
+split:
+  train: 0.6
+  val: 0.2
+  test: 0.2
+
+default_feature_set: full
+
+# Mỗi bộ đặc trưng là một "công thức". Thêm bộ mới chỉ cần thêm một khối ở đây.
+# Cột hằng số luôn bị loại (xác định trên train), không cần khai báo.
+feature_sets:
+  full:                       # baseline: tất cả đặc trưng
+    description: "Toàn bộ đặc trưng số + Destination Port + Protocol"
+    include_numeric: null     # null = lấy tất cả
+    exclude_numeric: []
+    use_port: true
+    use_protocol: true
+    corr_threshold: null      # null = không lọc tương quan
+
+  no_port:                    # kiểm tra mô hình có phụ thuộc cổng không
+    description: "Như full nhưng bỏ Destination Port"
+    include_numeric: null
+    exclude_numeric: []
+    use_port: false
+    use_protocol: true
+    corr_threshold: null
+
+  decorrelated:               # bỏ đặc trưng trùng thông tin (tính trên train)
+    description: "Như full nhưng lọc cặp tương quan |r| > 0.98"
+    include_numeric: null
+    exclude_numeric: []
+    use_port: true
+    use_protocol: true
+    corr_threshold: 0.98
+
+  selected43:                 # bộ chọn tay từ pipeline cũ
+    description: "43 đặc trưng số chọn tay + Port + Protocol"
+    include_numeric:
+      - Flow Duration
+      - Flow Bytes/s
+      - Flow Packets/s
+      - Fwd Packets/s
+      - Bwd Packets/s
+      - Total Fwd Packets
+      - Total Backward Packets
+      - Total Length of Fwd Packets
+      - Total Length of Bwd Packets
+      - Down/Up Ratio
+      - Flow IAT Mean
+      - Flow IAT Std
+      - Flow IAT Min
+      - Flow IAT Max
+      - Fwd IAT Mean
+      - Fwd IAT Std
+      - Bwd IAT Mean
+      - Bwd IAT Std
+      - Packet Length Mean
+      - Packet Length Std
+      - Max Packet Length
+      - Min Packet Length
+      - Fwd Packet Length Mean
+      - Fwd Packet Length Std
+      - Bwd Packet Length Mean
+      - Bwd Packet Length Std
+      - SYN Flag Count
+      - ACK Flag Count
+      - RST Flag Count
+      - FIN Flag Count
+      - PSH Flag Count
+      - URG Flag Count
+      - Fwd Header Length
+      - Bwd Header Length
+      - Average Packet Size
+      - Init_Win_bytes_forward
+      - Init_Win_bytes_backward
+      - act_data_pkt_fwd
+      - min_seg_size_forward
+      - Idle Mean
+      - Active Mean
+      - Subflow Fwd Bytes
+      - Subflow Bwd Bytes
+    exclude_numeric: []
+    use_port: true
+    use_protocol: true
+    corr_threshold: null

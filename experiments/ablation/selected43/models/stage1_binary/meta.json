@@ -1,0 +1,57 @@
+{
+  "feature_set": "selected43",
+  "params": {
+    "use_kernel": true,
+    "C": 56.23700779420784,
+    "sw_alpha": 0.447108903193458,
+    "class_weight": null,
+    "penalty": "l2",
+    "max_iter": 5000,
+    "gamma": 0.006750380399253753,
+    "n_components": 500
+  },
+  "seed": 42,
+  "threshold": -0.288675697671847,
+  "threshold_method": {
+    "method": "recall_at_fpr",
+    "target_fpr": 0.01
+  },
+  "fit_seconds": 152.41683864593506,
+  "val_metrics": {
+    "threshold": -0.288675697671847,
+    "precision": 0.9531199192689354,
+    "recall": 0.998308826983605,
+    "f1": 0.9751911571532642,
+    "fpr": 0.009977139202687934,
+    "ap": 0.9991742801303745,
+    "tn": 414877,
+    "fp": 4181,
+    "fn": 144,
+    "tp": 85004
+  },
+  "val_metrics_thr0": {
+    "threshold": 0.0,
+    "precision": 0.9705862171496534,
+    "recall": 0.996735096537793,
+    "f1": 0.9834868764123066,
+    "fpr": 0.0061375752282500275,
+    "ap": 0.9991742801303745,
+    "tn": 416486,
+    "fp": 2572,
+    "fn": 278,
+    "tp": 84870
+  },
+  "val_recall_by_class": {
+    "Bot": 0.7051282051282052,
+    "DDoS": 0.9996094207710033,
+    "DoS GoldenEye": 0.9985415653864852,
+    "DoS Hulk": 0.999826434088345,
+    "DoS Slowhttptest": 1.0,
+    "DoS slowloris": 1.0,
+    "FTP-Patator": 0.9983136593591906,
+    "PortScan": 0.9997794806769943,
+    "Rare Attack": 0.8888888888888888,
+    "SSH-Patator": 1.0,
+    "Web Attack": 0.9929906542056075
+  }
+}

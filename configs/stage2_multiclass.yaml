@@ -1,0 +1,15 @@
+feature_set: full
+
+baseline:
+  use_kernel: false
+  C: 1.0
+  class_weight: balanced
+  penalty: l2
+  max_iter: 5000
+  multi_class: ovr        # ovr | crammer_singer
+
+# Thêm mẫu BENIGN vào tầng 2 để sửa FP của tầng 1
+include_benign:
+  enabled: true
+  source: stage1_fp       # stage1_fp: chỉ Benign bị tầng 1 báo nhầm | random
+  max_ratio: 1.0          # số Benign tối đa = max_ratio x số mẫu tấn công train

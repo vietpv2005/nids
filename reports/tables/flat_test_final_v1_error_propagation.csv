@@ -1,0 +1,12 @@
+y_true_multi,support,lost_at_s1,wrong_at_s2,correct
+Bot,389,0.3445,0.0,0.6555
+DDoS,25603,0.0,0.0002,0.9998
+DoS GoldenEye,2057,0.016,0.0088,0.9752
+DoS Hulk,34569,0.0,0.0,1.0
+DoS Slowhttptest,1046,0.0029,0.0354,0.9618
+DoS slowloris,1077,0.0028,0.0167,0.9805
+FTP-Patator,1186,0.0,0.0,1.0
+PortScan,18139,0.0003,0.0019,0.9978
+Rare Attack,9,0.8889,0.0,0.1111
+SSH-Patator,644,0.0,0.0,1.0
+Web Attack,429,0.0233,0.007,0.9697

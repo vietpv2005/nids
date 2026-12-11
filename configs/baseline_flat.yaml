@@ -1,0 +1,15 @@
+feature_set: full
+
+baseline:
+  use_kernel: false
+  C: 1.0
+  class_weight: null     # để null khi dùng sw_alpha
+  penalty: l2
+  max_iter: 3000
+  sw_alpha: 0.0          # 0 = không trọng số; thử 0.5 để cứu lớp nhỏ (Bot, Web Attack)
+
+# Điểm hoạt động Benign/Attack của flat.
+# Mặc định argmax thường bỏ sót lớp nhỏ. Bật để so công bằng với tầng 1 (FPR <= 1%).
+benign_offset:
+  enabled: true
+  target_fpr: 0.01

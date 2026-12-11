@@ -1,0 +1,33 @@
+# Dữ liệu lớn
+data/raw/*
+data/interim/*
+data/processed/*
+data/exports/*
+!**/.gitkeep
+
+# Model và output
+models/*
+outputs/*
+!models/*/.gitkeep
+!outputs/*/.gitkeep
+
+# Optuna: bỏ .db, giữ best_params.json
+optuna/**/*.db
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+splits/*
+!splits/.gitkeep
+
+# Bỏ qua thư mục flow_extraction_runs trong data
+data/flow_extraction_runs/*
+!data/flow_extraction_runs/.gitkeep
+
+# Bỏ qua file model và dữ liệu nặng nằm bên trong experiments
+experiments/**/*.joblib
+experiments/**/*.parquet

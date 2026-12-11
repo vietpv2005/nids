@@ -1,0 +1,21 @@
+label_map:
+  "BENIGN": "BENIGN"
+  "DoS Hulk": "DoS Hulk"
+  "DDoS": "DDoS"
+  "PortScan": "PortScan"
+  "DoS GoldenEye": "DoS GoldenEye"
+  "DoS slowloris": "DoS slowloris"
+  "DoS Slowhttptest": "DoS Slowhttptest"
+  "FTP-Patator": "FTP-Patator"
+  "SSH-Patator": "SSH-Patator"
+  "Bot": "Bot"
+  "Web Attack - Brute Force": "Web Attack"
+  "Web Attack - XSS": "Web Attack"
+  "Web Attack - Sql Injection": "Web Attack"
+  "Infiltration": "Rare Attack"
+  "Heartbleed": "Rare Attack"
+
+benign_label: "BENIGN"
+# Lớp không đưa vào macro-F1 chính (vẫn báo cáo riêng)
+exclude_from_main_metric:
+  - "Rare Attack"

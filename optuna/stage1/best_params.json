@@ -1,0 +1,10 @@
+{
+  "use_kernel": true,
+  "C": 56.23700779420784,
+  "sw_alpha": 0.447108903193458,
+  "class_weight": null,
+  "penalty": "l2",
+  "max_iter": 5000,
+  "gamma": 0.006750380399253753,
+  "n_components": 500
+}

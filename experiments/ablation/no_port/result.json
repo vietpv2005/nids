@@ -1,0 +1,49 @@
+{
+  "feature_set": "no_port",
+  "summary": {
+    "n_features": 71.0,
+    "n_dropped_corr": 0.0,
+    "macro_f1_attack": 0.9184817853581091,
+    "macro_f1_with_benign": 0.9256463737023569,
+    "recall_binary": 0.9897237750739888,
+    "precision_binary": 0.9837391730674947,
+    "fpr": 0.0033241221978819162,
+    "false_alarms": 1393.0,
+    "missed_attacks": 875.0,
+    "bot_recall": 0.617948717948718,
+    "bot_f1": 0.5533869115958668,
+    "web_attack_f1": 0.9264367816091954,
+    "s1_threshold": -0.3447558216633557,
+    "fit_s1_sec": 286.52330255508423,
+    "fit_s2_sec": 526.4573664665222
+  },
+  "recall": {
+    "BENIGN": 0.9966758778021181,
+    "Bot": 0.617948717948718,
+    "DDoS": 0.9984767410069133,
+    "DoS GoldenEye": 0.9893048128342246,
+    "DoS Hulk": 0.983771587260262,
+    "DoS Slowhttptest": 0.9665391969407265,
+    "DoS slowloris": 0.9535747446610956,
+    "FTP-Patator": 0.9940978077571669,
+    "PortScan": 0.9970781189701747,
+    "Rare Attack": 0.5555555555555556,
+    "SSH-Patator": 0.9145962732919255,
+    "Web Attack": 0.9415887850467289
+  },
+  "f1": {
+    "BENIGN": 0.9972922571448356,
+    "Bot": 0.5533869115958668,
+    "DDoS": 0.9977947346851155,
+    "DoS GoldenEye": 0.9750838524197413,
+    "DoS Hulk": 0.9846260748718839,
+    "DoS Slowhttptest": 0.8998664886515354,
+    "DoS slowloris": 0.924808644754615,
+    "FTP-Patator": 0.9890939597315436,
+    "PortScan": 0.9920737226077179,
+    "Rare Attack": 0.625,
+    "SSH-Patator": 0.9416466826538769,
+    "Web Attack": 0.9264367816091954
+  },
+  "total_minutes": 16.1
+}

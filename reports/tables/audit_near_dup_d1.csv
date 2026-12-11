@@ -1,0 +1,13 @@
+label_multi,val,test
+BENIGN,0.559,0.558
+Bot,0.859,0.81
+DDoS,0.445,0.444
+DoS GoldenEye,0.316,0.314
+DoS Hulk,0.283,0.28
+DoS Slowhttptest,0.882,0.894
+DoS slowloris,0.825,0.855
+FTP-Patator,0.819,0.828
+PortScan,0.983,0.981
+Rare Attack,0.0,0.0
+SSH-Patator,0.665,0.688
+Web Attack,0.921,0.925

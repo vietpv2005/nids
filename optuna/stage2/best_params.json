@@ -1,0 +1,8 @@
+{
+  "use_kernel": false,
+  "C": 74.19421457829168,
+  "class_weight": "balanced",
+  "penalty": "l2",
+  "max_iter": 5000,
+  "multi_class": "ovr"
+}

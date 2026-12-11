@@ -1,0 +1,30 @@
+{
+  "split": {
+    "train_end": 0.6,
+    "val_end": 0.8,
+    "gap": 0.005
+  },
+  "threshold": -0.03416967428926432,
+  "fit_seconds": {
+    "stage1": 187.795343875885,
+    "stage2": 448.1182219982147
+  },
+  "val": {
+    "macro_f1_attack": 0.9314383894816464,
+    "macro_f1_with_benign": 0.9375905319852836,
+    "recall_binary": 0.9934232715008432,
+    "precision_binary": 0.997822246957195,
+    "fpr": 0.0004405491200031328,
+    "false_alarms": 180,
+    "missed_attacks": 546
+  },
+  "test": {
+    "macro_f1_attack": 0.8407832190634472,
+    "macro_f1_with_benign": 0.8549575934580875,
+    "recall_binary": 0.9700769758953417,
+    "precision_binary": 0.9972878585228118,
+    "fpr": 0.0005360040530717438,
+    "false_alarms": 219,
+    "missed_attacks": 2484
+  }
+}

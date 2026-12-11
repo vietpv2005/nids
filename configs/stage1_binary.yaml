@@ -1,0 +1,16 @@
+feature_set: full
+
+baseline:
+  use_kernel: false
+  C: 1.0
+  class_weight: null
+  penalty: l2
+  max_iter: 5000
+
+threshold:
+  method: recall_at_fpr        # max_f1 | recall_at_fpr
+  target_fpr: 0.01      # dùng khi method = recall_at_fpr
+
+  #FPR: False Positive Rate: Tỉ lệ cảnh báo nhầm là tấn công: FP / FP + TN
+  # recal_at_fpr: hạn chế False Positive Rate tại 1 số, xem phát hiện được bao nhiêu % tấn công vì
+  # SOC ko thể xử lý hết các cảnh báo nếu báo nhầm quá nhiều

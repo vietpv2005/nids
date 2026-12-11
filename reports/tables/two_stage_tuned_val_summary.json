@@ -1,0 +1,24 @@
+{
+  "binary": {
+    "precision": 0.99272855216091,
+    "recall": 0.9940926386996759,
+    "fpr": 0.0014795088030773783,
+    "ap_stage1": 0.9991481784892019,
+    "tn": 418438.0,
+    "fp": 620.0,
+    "fn": 503.0,
+    "tp": 84645.0,
+    "f1": 0.9934101271616602
+  },
+  "macro_f1_with_benign": 0.9485123643175211,
+  "macro_f1_attack_only": 0.9434976104557287,
+  "excluded_labels": [
+    "Rare Attack"
+  ],
+  "benign": {
+    "benign_total": 419058,
+    "s1_false_alarm": 4186,
+    "fixed_by_s2": 3566,
+    "final_false_alarm": 620
+  }
+}

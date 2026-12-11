@@ -1,0 +1,13 @@
+label_multi,Friday-WorkingHours-Afternoon-DDos,Friday-WorkingHours-Afternoon-PortScan,Friday-WorkingHours-Morning,Monday-WorkingHours,Thursday-WorkingHours-Afternoon-Infilteration,Thursday-WorkingHours-Morning-WebAttacks,Tuesday-WorkingHours,Wednesday-workingHours
+BENIGN,95068,121560,178149,502657,245833,154447,400836,396737
+Bot,0,0,1948,0,0,0,0,0
+DDoS,128014,0,0,0,0,0,0,0
+DoS GoldenEye,0,0,0,0,0,0,0,10286
+DoS Hulk,0,0,0,0,0,0,0,172846
+DoS Slowhttptest,0,0,0,0,0,0,0,5228
+DoS slowloris,0,0,0,0,0,0,0,5385
+FTP-Patator,0,0,0,0,0,0,5931,0
+PortScan,0,90694,0,0,0,0,0,0
+Rare Attack,0,0,0,0,36,0,0,11
+SSH-Patator,0,0,0,0,0,0,3219,0
+Web Attack,0,0,0,0,0,2143,0,0

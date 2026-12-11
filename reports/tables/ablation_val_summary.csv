@@ -1,0 +1,4 @@
+,n_features,n_dropped_corr,macro_f1_attack,macro_f1_with_benign,recall_binary,precision_binary,fpr,false_alarms,missed_attacks,bot_recall,bot_f1,web_attack_f1,s1_threshold,fit_s1_sec,fit_s2_sec,d_macro_f1_vs_full
+full,96.0,0.0,0.9434,0.94843,0.99409,0.99271,0.00148,622.0,503.0,0.62308,0.58838,0.96355,-0.41187,406.93255,421.47936,0.0
+no_port,71.0,0.0,0.91848,0.92565,0.98972,0.98374,0.00332,1393.0,875.0,0.61795,0.55339,0.92644,-0.34476,286.5233,526.45737,-0.02492
+decorrelated,71.0,25.0,0.93347,0.93938,0.99406,0.99064,0.00191,800.0,506.0,0.62308,0.55734,0.92188,-0.39549,183.23468,275.13736,-0.00993

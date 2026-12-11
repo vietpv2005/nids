@@ -1,0 +1,32 @@
+{
+  "final_v1": {
+    "time": "2026-11-19T14:35:19",
+    "hashes": {
+      "models/stage1_binary/model.joblib": "fd18d83b347a8090",
+      "models/stage1_binary/meta.json": "4d3690412d6c9435",
+      "models/stage2_multiclass/model.joblib": "d3abf3c52db576b0",
+      "models/stage2_multiclass/meta.json": "978b93d99bf57d38",
+      "models/flat_baseline/model.joblib": "ca936dbe8923e374",
+      "models/flat_baseline/meta.json": "38795beee0674190"
+    },
+    "feature_set": "full",
+    "stage1_params": {
+      "use_kernel": true,
+      "C": 56.23700779420784,
+      "sw_alpha": 0.447108903193458,
+      "class_weight": null,
+      "penalty": "l2",
+      "max_iter": 5000,
+      "gamma": 0.006750380399253753,
+      "n_components": 500
+    },
+    "stage2_params": {
+      "use_kernel": false,
+      "C": 74.19421457829168,
+      "class_weight": "balanced",
+      "penalty": "l2",
+      "max_iter": 5000,
+      "multi_class": "ovr"
+    }
+  }
+}

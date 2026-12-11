@@ -1,0 +1,33 @@
+{
+  "feature_set": "full",
+  "params": {
+    "use_kernel": false,
+    "C": 74.19421457829168,
+    "class_weight": "balanced",
+    "penalty": "l2",
+    "max_iter": 5000,
+    "multi_class": "ovr"
+  },
+  "seed": 42,
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "PortScan",
+    "Rare Attack",
+    "SSH-Patator",
+    "Web Attack"
+  ],
+  "include_benign": {
+    "enabled": true,
+    "source": "stage1_fp",
+    "max_ratio": 1.0
+  },
+  "fit_seconds": 421.4793562889099,
+  "val_macro_f1_main": 0.9499228161619218
+}
