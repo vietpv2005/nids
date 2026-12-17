@@ -18,8 +18,12 @@ def main():
     lab = cfg["label_column"]
     frames = []
     for f in files:
+        print(f"Đang đọc: {f.name} ...")
         df = pd.read_csv(f, encoding="latin1", low_memory=False)
         df.columns = df.columns.str.strip()
+        if lab not in df.columns:
+            print(f"--> LỖI Ở FILE NÀY: {f.name} | Các cột hiện có: {list(df.columns)}")
+            break
 
         n_raw = len(df)
         df = df.dropna(how="all")              # bỏ dòng trống hoàn toàn

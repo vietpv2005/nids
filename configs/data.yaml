@@ -1,5 +1,5 @@
 paths:
-  raw_dir: data/raw
+  raw_dir: data/raw/MachineLearningCVE
   raw_merged: data/interim/raw_merged.parquet
   merged: data/interim/merged.parquet
   qa_dir: data/interim/qa

@@ -1,8 +1,10 @@
 {
-  "use_kernel": false,
-  "C": 74.19421457829168,
-  "class_weight": "balanced",
+  "use_kernel": true,
+  "C": 67.32248920775338,
+  "class_weight": null,
   "penalty": "l2",
   "max_iter": 5000,
-  "multi_class": "ovr"
+  "multi_class": "ovr",
+  "gamma": 0.0017456037635797405,
+  "n_components": 200
 }
